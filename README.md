@@ -14,6 +14,9 @@
       <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" width="40" height="40"/></td>
       <td><img src="https://www.vectorlogo.zone/logos/nuxtjs/nuxtjs-icon.svg" width="40" height="40"/></td>
       <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="40" height="40"/></td>
+       <td>
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original-wordmark.svg" width="50" height="40"/>
+      </td>
     </tr>
     <tr>
       <td><img src="https://img.icons8.com/?size=40&id=13664&format=png&color=000000" width="40" height="40"/></td>
@@ -26,11 +29,7 @@
       <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="40" height="40"/></td>
       <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gulp/gulp-plain.svg" width="40" height="40"/></td>
     </tr>
-    <tr>
-      <td colspan="9" align="center">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original-wordmark.svg" width="50" height="40"/>
-      </td>
-    </tr>
+    
   </table>
 </p>
 
